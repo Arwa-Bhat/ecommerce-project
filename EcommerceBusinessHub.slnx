@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/API/">
+    <Project Path="EcommerceBusinessHub.API/EcommerceBusinessHub.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Core/">
+    <Project Path="EcommerceBusinessHub.Application/EcommerceBusinessHub.Application.csproj" />
+    <Project Path="EcommerceBusinessHub.Domain/EcommerceBusinessHub.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/External/">
+    <Project Path="EcommerceBusinessHub.Infrastructure/EcommerceBusinessHub.Infrastructure.csproj" />
+    <Project Path="EcommerceBusinessHub.Persistence/EcommerceBusinessHub.Persistence.csproj" />
+  </Folder>
+</Solution>
