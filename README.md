@@ -1,6 +1,6 @@
 # E-Commerce Web Application
 
-A full-stack e-commerce web application developed using React.js, ASP.NET Core Web API, Entity Framework Core, and Microsoft SQL Server. The application provides a complete online shopping experience with user authentication, product browsing, category management, shopping cart, wishlist functionality, and RESTful API integration.
+A full-stack e-commerce web application developed using React.js, ASP.NET Core Web API, Entity Framework Core, and Microsoft SQL Server. The application provides a complete online shopping experience with user authentication, product browsing, category management, shopping cart and RESTful API integration.
 
 ## Overview
 
@@ -18,7 +18,6 @@ The application follows RESTful API principles and implements authentication, au
 - Product category management
 - Shopping cart management
 - Add, update, and remove cart items
-- Wishlist functionality
 - Product stock management
 - RESTful API integration
 - CRUD operations
